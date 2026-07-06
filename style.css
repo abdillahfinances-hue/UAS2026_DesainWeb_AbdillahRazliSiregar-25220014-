@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana ;
+}
+
+.navigasi {
+    background-color: rgb(10, 57, 57);
+    width: 100%;
+    height: 70px;
+    color: white;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    padding-top: 20px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+}
+
+.menu {
+   padding-right: 30px;
+}
+
+.menu ul li {
+    list-style: none;
+    display: inline-block;
+    margin-right: 50px;
+    
+    
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.menu ul li a:hover {
+    color: rgb(34, 113, 95);
+
+}
+
+.banner a button {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(50, 56, 54);
+}
+.banner {
+    background-color: rgb(51, 105, 85);
+    height: 600px;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+
+    
+}
+
+.about {
+    width: 80%;
+    margin: 80px auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+
+}
+
+.about img {
+    width: 100px;
+    height: 150px;
+    border-radius: 100px;
+}
+
+.about-text h2 {
+    margin-bottom: 15px;
+    color: aqua;
+}
+
+.about-text p {
+    text-align: justify;
+} 
+
+.banner img {
+    border-radius: 5000px;
+    height: 150px;
+    border: 6px solid white;
+    margin-top: 100px;
+}
+
+.banner h1 {
+   
+    font-size: clamp(1.5rem, 5vw, 3rem); 
+    padding: 0 20px;
+}
+
+
+
+.banner button {
+    margin-top: 50px;
+    padding: 10px;
+    width: 400px;
+    border-radius: 50px;
+    border: none;
+    
+}
+
+.banner button:hover {
+    background-color: rgb(118, 159, 149);
+    border: 1px solid rgb(10, 57, 57);
+    
+}
+
+h1 span:before {
+    content: '';
+    animation: gerak 8s infinite ease;
+    transform: translateY(-50%);
+    color: rgb(221, 237, 242);
+    font-family: 70px;
+    font-size: 60px;
+}
+
+.box-pendidikan {
+    text-align: center;
+    color: rgb(40, 38, 38) ;
+    margin-top: 90px;
+    align-content: center;
+}
+
+.flex-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.box-pendidikan h3, p {
+    margin-top: 10px;
+    margin-bottom: 13px;
+    padding: 0px;
+
+}
+
+.box-softskill {
+    text-align: center;
+    color: rgb(40, 38, 38) ;
+    margin: 0px auto ;
+    
+}
+
+.box-kiri, .box-tengah, .box-kanan {
+    width: 300px;
+    height: 300px;
+    background-color: rgb(224, 228, 227);
+    text-align: center;
+    padding: 30px 15px;
+    margin: 70px 20px 20px 55px;
+    border-radius: 10px;
+}
+
+.box-kiri:hover, .box-tengah:hover, .box-kanan:hover {
+    background-color: rgb(118, 159, 149);
+color: white;
+
+}
+
+.box-kontak {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(118, 159, 149);
+    color: white;
+    text-align: left;
+    margin: 50px auto 0;
+    max-width: 900px;
+    padding: 25px 40px;
+    border-radius: 20px;
+}
+
+.kontak-kiri {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.box-kontak img {
+    width: 60px;
+}
+
+.kontak-teks h3 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.kontak-teks p {
+    margin: 0;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+.btn-contact {
+    background-color: rgb(10, 57, 57);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.footer {
+    background-color:  rgb(10, 57, 57);
+    width: 100%;
+    height: 40px;
+    padding: 3px;
+    color: white;
+    margin: 50px auto 0px;
+    text-align: center;
+}
+@keyframes gerak {
+    0% {
+        content: 'Selamat Datang';
+    }
+
+    50% {
+        content: 'Saya Abdillah Razli Siregar';
+    }
+
+    100% {
+        content: 'Terimakasih Sudah Singgah';
+    }
+}
+
